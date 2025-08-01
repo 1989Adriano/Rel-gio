@@ -1,0 +1,87 @@
+body{     
+    font-size: 1.6vw;    
+}
+
+header{      
+    color: white;  
+    text-align: center;
+}
+
+section{
+    background-color: white;
+    border-radius: 50px;
+    padding: 1%;
+    width: 47%;    
+    margin: auto;
+    box-shadow: 0.2vw 0.2vw 0.2vw rgba(18, 19, 18, 0.637);
+}   
+
+footer{
+    font-size: 1.5vw;
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+div{
+    text-align: center;        
+}
+
+#foto1{
+    width: 50%;     
+    background-size: cover;
+    background-position: center;
+}
+#imagem{
+    width: 60%;
+    height: 100%;
+    padding: 1vw;
+    padding-left: 20%;
+}
+
+@media screen and (max-width: 1200px) {
+    body{
+        font-size: 2vw;
+    }
+    header{
+        font-size: 1.8vw;
+    }
+    section{
+        width: 70%;
+        padding: 3%;
+    }
+    footer{
+        font-size: 1.5vw;
+    }
+    #foto1{
+        width: 80%;
+    }
+    #imagem{
+        width: 80%;
+        padding-left: 10%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body{
+        font-size: 4vw;
+    }
+    header{
+        padding-top: 14vw;
+        font-size: 3vw;
+    }
+    section{
+        width: 90%;
+        padding: 5%;
+    }
+    footer{
+        font-size: 2.5vw;
+    }
+    #foto1{
+        width: 100%;
+    }
+    #imagem{
+        width: 100%;
+        padding-left: 0;
+    }
+}
